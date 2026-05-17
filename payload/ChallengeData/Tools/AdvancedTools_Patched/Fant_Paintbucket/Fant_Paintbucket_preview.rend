@@ -1,0 +1,19 @@
+{
+    "lodList": [
+		{
+			"mesh": "$SURVIVAL_DATA/Objects/Mesh/construction/obj_construction_paintcan.fbx",
+		    "subMeshMap": {
+				"phongE1": {
+					"textureList": [	
+						"$CHALLENGE_DATA/Scripts/AdvancedTools/Tools/Fant_Paintbucket/obj_construction_paintcan_dif.tga",
+						"$CHALLENGE_DATA/Scripts/AdvancedTools/Tools/Fant_Paintbucket/obj_construction_paintcan_asg.tga",
+						"$CHALLENGE_DATA/Scripts/AdvancedTools/Tools/Fant_Paintbucket/obj_construction_paintcan_nor.tga"
+					],
+					"material" : "DifAsgNor"
+				}
+			},
+			
+		    "maxViewDistance": 1000.0
+		}
+    ]
+}

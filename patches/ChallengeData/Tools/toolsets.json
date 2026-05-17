@@ -1,0 +1,14 @@
+{
+	"toolSetList": [
+		"$GAME_DATA/Tools/ToolSets/tools.json",
+		"$GAME_DATA/Tools/ToolSets/deprecated.json",
+		"$GAME_DATA/Tools/ToolSets/core.json",
+
+		"$SURVIVAL_DATA/Tools/ToolSets/spudguns.json",
+		"$SURVIVAL_DATA/Tools/ToolSets/carry.json",
+
+		"$CHALLENGE_DATA/Tools/ToolSets/tools.json",
+		"$CHALLENGE_DATA/Tools/ToolSets/advanced_tools_bridge.json"
+	]
+}
+

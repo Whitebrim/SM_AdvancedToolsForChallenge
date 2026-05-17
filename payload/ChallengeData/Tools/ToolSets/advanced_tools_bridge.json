@@ -1,0 +1,54 @@
+{
+	"toolList": [
+		{
+			"name": "Fant_Block_Editor",
+			"uuid": "ef2e37c6-e68d-4718-a1eb-f4676fb33db0",
+			"previewRenderable": "$CHALLENGE_DATA/Tools/AdvancedTools_Patched/Fant_Block_Editor/Fant_Block_Editor_preview.rend",
+			"previewRotation": [-1, 0, 0, 0, 0, 1, 0, 1, 0],
+			"script": {
+				"file": "$CHALLENGE_DATA/Scripts/AdvancedToolsShim/Fant_Block_Editor_shim.lua",
+				"class": "Fant_Block_Editor"
+			}
+		},
+		{
+			"name": "Fant_Paintbucket",
+			"uuid": "2e34a961-54bd-4028-b3e6-3cf3935ec336",
+			"previewRenderable": "$CHALLENGE_DATA/Tools/AdvancedTools_Patched/Fant_Paintbucket/Fant_Paintbucket_preview.rend",
+			"previewRotation": [-1, 0, 0, 0, 0, 1, 0, 1, 0],
+			"script": {
+				"file": "$CHALLENGE_DATA/Scripts/AdvancedToolsShim/Fant_Paintbucket_shim.lua",
+				"class": "Fant_Paintbucket"
+			}
+		},
+		{
+			"name": "Fant_Mutliconnecttool",
+			"uuid": "d365ca2a-fa07-4f57-a571-83920bed1ded",
+			"previewRenderable": "$CHALLENGE_DATA/Tools/AdvancedTools_Patched/Fant_Mutliconnecttool/Fant_Mutliconnecttool_preview.rend",
+			"previewRotation": [-1, 0, 0, 0, 0, 1, 0, 1, 0],
+			"script": {
+				"file": "$CHALLENGE_DATA/Scripts/AdvancedToolsShim/Fant_Mutliconnecttool_shim.lua",
+				"class": "Fant_Mutliconnecttool"
+			}
+		},
+		{
+			"name": "Fant_Measurement_Tool",
+			"uuid": "94d570ef-d10e-4754-aedf-fd8a99cb87ff",
+			"previewRenderable": "$CHALLENGE_DATA/Tools/AdvancedTools_Patched/Fant_Measurement_Tool/Fant_Measurement_Tool_preview.rend",
+			"previewRotation": [-1, 0, 0, 0, 0, 1, 0, 1, 0],
+			"script": {
+				"file": "$CHALLENGE_DATA/Scripts/AdvancedToolsShim/Fant_Measurement_Tool_shim.lua",
+				"class": "Fant_Measurement_Tool"
+			}
+		},
+		{
+			"name": "Fant_Gravitygun",
+			"uuid": "78d04945-558e-45c4-8d20-a38de1325cd9",
+			"previewRenderable": "$CHALLENGE_DATA/Tools/AdvancedTools_Patched/Fant_Gravitygun/Fant_Gravitygun_preview.rend",
+			"previewRotation": [-1, 0, 0, 0, 0, 1, 0, 1, 0],
+			"script": {
+				"file": "$CHALLENGE_DATA/Scripts/AdvancedToolsShim/Fant_Gravitygun_shim.lua",
+				"class": "Fant_Gravitygun"
+			}
+		}
+	]
+}
